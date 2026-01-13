@@ -1,0 +1,33 @@
+name: contact_app
+description: Aplikasi Manajemen Kontak dengan CRUD
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Database lokal
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  
+  # Storage lokal untuk login session
+  shared_preferences: ^2.2.2
+  
+  # Untuk membuka URL (WhatsApp, Telepon, Email)
+  url_launcher: ^6.2.2
+  
+  # Icons
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
